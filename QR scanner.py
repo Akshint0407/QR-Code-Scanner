@@ -18,8 +18,8 @@ model_path = r"C:\Users\akshi\Desktop\QR code\exp.pt"
 
 detected_folder = r"C:\Users\akshi\Desktop\QR code\beast\detected"
 decoded_folder  = r"C:\Users\akshi\Desktop\QR code\beast\decoded"
-not_decoded_folder = r"C:\Users\akshi\Desktop\QR code\beast\not_decoded"   # <-- NEW
-not_detected_folder = r"C:\Users\akshi\Desktop\QR code\beast\not_detected" # <-- NEW (bonus)
+not_decoded_folder = r"C:\Users\akshi\Desktop\QR code\beast\not_decoded"  
+not_detected_folder = r"C:\Users\akshi\Desktop\QR code\beast\not_detected" 
 output_file     = r"C:\Users\akshi\Desktop\QR code\beast\results.txt"
 
 # WeChat model files (from opencv-contrib wechat_qrcode models)
