@@ -1,12 +1,14 @@
 Results for THE BEAST (YOLO + zxing > wechat > pyzbar > opencv cascade)
 ----------------------
-Total Images        : 3686
-Detected            : 3675
-Not Detected        : 11
-Decoded             : 2285
-Not Decoded         : 1390
-Detector Accuracy   : 99.70%
-Decoder Accuracy    : 62.18%
-Overall Decode Rate : 61.99%
-Fallback saves      : 23
-Variant saves       : 221
+Total Images        : 3677
+Detected            : 3668
+Not Detected        : 9
+Decoded             : 2344
+Not Decoded         : 1324
+Detector Accuracy   : 99.76%
+Decoder Accuracy    : 63.90%
+Overall Decode Rate : 63.75%
+Fallback saves      : 20
+Variant saves       : 260
+QR Code             : 2309
+Data Matrix         : 37
